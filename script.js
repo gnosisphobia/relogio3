@@ -5,7 +5,7 @@ function identificar_horas() {
 
   const data = new Date();
   const hora = data.getHours();
- 
+  
   mensagem.innerHTML = `Agora são <strong>${hora}</strong> horas`;
 
   if (hora >= 0 && hora < 12) {

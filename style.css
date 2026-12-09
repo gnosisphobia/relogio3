@@ -1,0 +1,36 @@
+* {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+header {
+  color: white;
+  text-align: center;
+}
+
+body {
+  background-color: cornflowerblue;
+  font-size: 15pt;
+}
+
+section {
+  background-color: white;
+  width: 600px;
+  margin: auto;
+  color: black;
+  padding: 15px;
+  border-radius: 5px;
+  box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.363);
+}
+
+img {
+    border-radius: 50%;
+    width: 250px;
+    height: 250px;
+    margin: 20px;
+}
+
+footer {
+  margin: 5px;
+  color: white;
+  text-align: center;
+}
